@@ -1,0 +1,18 @@
+---------------------------------------------------------------------- CUSTOMER DETAILS ----------------------------------------------------------------------
+
+Id: 109
+Name: rajdeep choudhury
+Phone no.: 1237891231
+Age: 19
+Gender: Male
+Email Id: raj@gmail.com
+Adhaar No.: 123456789999
+Destination: Ooty
+Accomodation: 5
+Priority: Executive
+Date of Travel: 11/12/2024
+Payment mode: NetBanking
+Travel Insurance: YES
+Export Luggage: YES
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

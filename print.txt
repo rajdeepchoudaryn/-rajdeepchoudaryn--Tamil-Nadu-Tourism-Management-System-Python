@@ -1,0 +1,24 @@
+---------------------------------TAMIL NADU TRAVEL MANAGEMENT MADURAI 625001---------------------------------
+
+----------------------------------------TRAVEL DETAILS----------------------------------------
+
+---------------------------------------------------------------------------------------------------
+Id-800
+Name-subhashish shit
+Phone no-1010101010
+Age-19
+Gender-Male
+Email Id-raj@gmail.com
+Adhaar No-123456789999
+Destination-Chennai
+Accomodation-5
+Priority-Executive
+Date of Travel-11/12/2024
+Payment mode-NetBanking
+Travel Insurance-YES
+Export Luggage-YES
+Distance-500.0 km
+You have to Pay-Rs.11756.0
+
+------------------------------------------THANK YOU ------------------------------------------
+---------------------------------------------------------------------------------------------------
